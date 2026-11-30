@@ -6,10 +6,10 @@
     {
       "id": "KfaQxNGbmiPotzY0OJkcq",
       "type": "rectangle",
-      "x": 405.5078125,
-      "y": 245.05859375,
-      "width": 277.91796875,
-      "height": 120.87109375,
+      "x": 445.02734375,
+      "y": 314.85546875,
+      "width": 331.4609375,
+      "height": 147.81640624999997,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -25,11 +25,11 @@
         "type": 3
       },
       "seed": 1554244586,
-      "version": 15,
-      "versionNonce": 286134390,
+      "version": 194,
+      "versionNonce": 1100514208,
       "isDeleted": false,
-      "boundElements": null,
-      "updated": 1795541135344,
+      "boundElements": [],
+      "updated": 1795546194205,
       "link": null,
       "locked": false
     }
